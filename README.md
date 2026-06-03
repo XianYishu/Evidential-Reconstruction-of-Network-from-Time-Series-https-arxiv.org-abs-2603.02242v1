@@ -1,0 +1,2 @@
+# Evidential-Reconstruction-of-Network-from-Time-Series-https-arxiv.org-abs-2603.02242v1
+EvidentialNetworkReconstruction/ ├── README.md ├── demo_main.m ├── generate_SIS_time_series.m ├── compute_association_matrices.m ├── compute_BPA_from_MA.m ├── compute_BPA_from_MN.m ├── fuse_evidences.m ├── reconstruct_DRMR.m ├── reconstruct_DRMS.m ├── validate_KL.m └── utils/     ├── get_largest_component.m     └── simulate_infection_accuracy.m
